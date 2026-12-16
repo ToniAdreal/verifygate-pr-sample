@@ -1,0 +1,16 @@
+{
+ "records": [
+  {
+   "record_hash": "9495766c525271d39573afc7a550e178fff47f98d8bcf9acef2bec12552abc31",
+   "created_at": "2026-12-16T08:21:17.577661+00:00",
+   "verdict": "FAIL",
+   "integrity": "INTACT",
+   "spec_name": "cart-total-tax-fix",
+   "checks": 2,
+   "repo": "ToniAdreal/verifygate-pr-sample",
+   "pr": "2",
+   "commit": "f85a96a",
+   "source": "GitHub Actions run"
+  }
+ ]
+}
