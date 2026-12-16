@@ -1,0 +1,45 @@
+{
+ "tool": "verifygate",
+ "version": "1.208.0",
+ "chain_version": 3,
+ "created_at": "2026-12-16T08:24:40.058605+00:00",
+ "verdict": "PASS",
+ "replay": "python3 -m verifygate run --spec .verifygate/spec.json --candidate . --mode judge",
+ "entries": [
+  {
+   "kind": "header",
+   "hash": "7d895bf88201253b5cb287c3d7089d1f5c5bad6e84321e558f424376f63d8fe0",
+   "spec_name": "cart-total-tax-fix",
+   "spec_hash": "faa268079bd10797779b7882ea92979cda009968aa195a2741dc29fd468c5572",
+   "candidate_tree_hash": "1afda54865bff646212a03b30788b42d3b0ea047ae13d6ad4629e04da2824d2a",
+   "mode": "judge"
+  },
+  {
+   "kind": "check",
+   "hash": "ef8c23c3e1fb7336a36191b901d195bc457e6c002a5532095ca036cf6d745439",
+   "name": "unit_tests",
+   "command": "node --test",
+   "exit_code": 0,
+   "duration_ms": 61,
+   "stdout_tail": "TAP version 13\n# Subtest: subtotal sums price * qty\nok 1 - subtotal sums price * qty\n  ---\n  duration_ms: 0.737511\n  ...\n# Subtest: total applies the tax rate\nok 2 - total applies the tax rate\n  ---\n  duration_ms: 0.10625\n  ...\n# Subtest: total rounds to cents\nok 3 - total rounds to cents\n  ---\n  duration_ms: 0.076635\n  ...\n# Subtest: total with zero tax equals the subtotal\nok 4 - total with zero tax equals the subtotal\n  ---\n  duration_ms: 0.065068\n  ...\n1..4\n# tests 4\n# suites 0\n# pass 4\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 37.191355\n",
+   "stderr_tail": "",
+   "timed_out": false,
+   "verdict": "PASS"
+  },
+  {
+   "kind": "check",
+   "hash": "5379e145d9385ad8cd590bfb88c1556517be71142e49d57bdeab39526162eba3",
+   "name": "repro_script",
+   "command": "node repro.js",
+   "exit_code": 0,
+   "duration_ms": 22,
+   "stdout_tail": "repro OK: 24\n",
+   "stderr_tail": "",
+   "timed_out": false,
+   "verdict": "PASS"
+  }
+ ],
+ "record_hash": "1975a641b764501aac91a766d774884953546117907dc5263ce3961f9bbe8a8c",
+ "signature": "a1a21e87fb8809921ebd6eef3972e4e7c742cea9002bb8efe14d2b3cdf20a909",
+ "signing_key_is_default_dev_key": true
+}
