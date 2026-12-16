@@ -11,3 +11,5 @@ function total(items, taxRate) {
 }
 
 module.exports = { subtotal, total };
+
+/* Rounding: totals are rounded to cents after tax. */
